@@ -1,0 +1,26 @@
+
+name: Publicar app en GitHub Pages
+
+# Eventos que activan el workflow
+on:
+  # Permite ejecutarlo manualmente desde GitHub Actions
+  workflow_dispatch:
+  # También se ejecuta automáticamente al hacer push
+  push:
+    # Solo cuando los cambios llegan a la rama main
+    branches: ["main"]
+
+# Lo que efectivamente hará
+jobs:
+  shinylive:
+    # Reutiliza un workflow oficial mantenido por Posit
+    uses: posit-dev/r-shinylive/.github/workflows/deploy-app.yaml@actions-v1
+    with:
+      # Carpeta donde está la aplicación Shiny
+      app-dir: app
+      # Versión de shinylive a utilizar
+      shinylive-version: shinylive
+    # Permisos necesarios para publicar en GitHub Pages
+    permissions:
+      pages: write
+      id-token: write
