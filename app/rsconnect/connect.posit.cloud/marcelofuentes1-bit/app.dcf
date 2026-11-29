@@ -1,0 +1,13 @@
+name: app
+title: app
+username: marcelofuentes1-bit
+account: marcelofuentes1-bit
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 01a223bf-5b42-a2d7-7e86-51b9c5e8e00e
+appGuid:
+bundleId:
+url: https://connect.posit.cloud/marcelofuentes1-bit/content/01a223bf-5b42-a2d7-7e86-51b9c5e8e00e
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
